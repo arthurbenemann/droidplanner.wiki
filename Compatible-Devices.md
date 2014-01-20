@@ -14,6 +14,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Galaxy Note 10.1 With RFD900
 * Samsung Galaxy Note 2
 * Samsung Galaxy Note 3 with xBee 2.4GHz
+* Samsung Galaxy Note 8.0
 * Samsung Galaxy Tab 2 7.0 (GT-P3113)
 * Samsung Galaxy Tab 10.1 (GT-P7500)
 * Samsung Galaxy S3 - micro USB, needs adapter
