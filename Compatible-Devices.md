@@ -27,6 +27,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 * Acer Iconia A500/A501 - 10" tablet, full size USB port, no adapter needed
 * Asus Memo Pad 7 - OTG cable with power needed and rooted kernal with USB Host Diagnostics app
 * Medion Lifetab E10315 (MD98621)
+* Iview 754TPCII 7” 800x480 tablet
 
 If your phone usb connection doesn't work you can try this out:
 [Usbhostcheck](https://play.google.com/store/apps/details?id=org.tauruslabs.usbhostcheck&feature=search_result)
@@ -36,3 +37,6 @@ If your phone usb connection doesn't work you can try this out:
 * Samsung Galaxy S Advance (I9070), with XBee 2.4GHz & Bluetooth, NO USB support
 
 If you have a device that runs DroidPlanner please add it to the list.
+
+## Incompatible
+* Proscan PLT7035-C
