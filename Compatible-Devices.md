@@ -8,6 +8,7 @@ Here is a list of Android device know to have compatibility with DroidPlanner:
 
 * Nexus 7 (2013) - This is our reference tablet
 * Google Nexus 7 (2012)
+* Nexus 5
 * Tablet Genesis GT-7230
 * T-pad tablet IS701/IS709C
 * Asus TF300T and TF300TG
